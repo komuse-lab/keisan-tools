@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>滞留日数・滞留在庫額 計算ツール｜入荷日からの経過日数を無料計算</title>
-<meta name="description" content="1商品の入荷日からの経過日数と滞留在庫額を計算する無料ツール。滞留判定日数（初期値90日）を超えたかどうかをその場で判定します。仕入単価と点数から滞留在庫額も表示。登録不要、入力はブラウザ内だけで処理されます。">
+<title>滞留在庫の計算｜入荷日から何日・90日超の滞留額を無料計算</title>
+<meta name="description" content="入荷日から何日たったかと、滞留している在庫の金額を計算。90日を超えたかどうかをその場で判定します。仕入単価と点数から滞留在庫額も表示。登録不要・無料。">
 <link rel="canonical" href="https://komuse-lab.github.io/keisan-tools/stagnation/">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
@@ -13,7 +13,7 @@
 <header class="site">
 <div class="brand">KOMUSE 計算ツール</div>
 <h1>滞留日数・滞留在庫額 計算ツール（単品）</h1>
-<p class="lead">1商品について、入荷日から何日経っているかと、滞留している在庫の金額を計算します。何日を超えたら滞留とするかは変更できます（初期値は90日）。</p>
+<p class="lead">入荷日から何日たったかと、滞留している在庫の金額を計算します。90日を超えたかどうかをその場で判定できます。判定日数は扱う商品に合わせて変えられます。</p>
 </header>
 
 <div class="card">
@@ -53,6 +53,7 @@
 <span class="formula">経過日数 ＝ 基準日 − 入荷日（日数）</span>
 <span class="formula">滞留判定 ＝ 経過日数が滞留判定日数を超えたら「滞留」。超過日数 ＝ 経過日数 − 滞留判定日数</span>
 <span class="formula">滞留在庫額 ＝ 仕入単価 × 点数</span>
+<p class="note">在庫全体の動きは<a href="../inventory-turnover/">在庫回転率・回転日数計算</a>で確認できます。</p>
 
 <h2>使い方・注意点</h2>
 <ul>
